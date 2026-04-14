@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "The YES IT Institute",
+    "slug": "the-yes-it-institute",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.theyesitinstitute.app"
+    },
+    "android": {
+      "package": "com.theyesitinstitute.app",
+      "permissions": [
+        "NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1df83fc4-534b-4427-be24-b0e334c67bd0"
+      }
+    }
+  }
+}
